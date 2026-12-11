@@ -1,0 +1,5 @@
+Django>=4.2,<5.1
+djangorestframework>=3.14
+django-filter>=23.0
+psycopg2-binary>=2.9  # opcional, si usas PostgreSQL
+python-dotenv>=1.0
